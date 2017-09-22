@@ -48,7 +48,8 @@ output:
 https://github.com/nikhilgurram97/pythonlabassignment2/blob/master/3.png
 https://github.com/nikhilgurram97/pythonlabassignment2/blob/master/4.png
 
-4. Using Numpy create random vector of size 15 and replace the maximum value by 100.
+
+4. Using Numpy create a random vector of size 15 and replace the maximum value by 100.
 code: https://github.com/nikhilgurram97/pythonlabassignment2/blob/master/ass2_4.py
 output:
 https://github.com/nikhilgurram97/pythonlabassignment2/blob/master/5.PNG
